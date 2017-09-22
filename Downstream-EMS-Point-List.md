@@ -1,1 +1,1 @@
-|2017-09-22|[[Downstream EMS Point List in SideBar]]|In Progress|
+On stream click, provide the user with a list of downstream EMS Points in SideBar (River tab) with an option to download .csv of list.
