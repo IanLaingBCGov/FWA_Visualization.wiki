@@ -1,0 +1,1 @@
+Implement a search box that allows the user to search for Geographic names. When found the user can click the search icon to zoom the map to that geographic name. This is the same as used in MTEC.
