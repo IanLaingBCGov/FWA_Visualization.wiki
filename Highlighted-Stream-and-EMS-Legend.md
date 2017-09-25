@@ -1,0 +1,1 @@
+Add a collapse-able legend to the map showing the colours for hovered over streams and clicked on streams, as well as EMS points.
