@@ -1,0 +1,1 @@
+Add to the search box ability for user to search by EMS Station ID Geographic names. When found the user can click the search icon to zoom the map to that EMS Station ID.
